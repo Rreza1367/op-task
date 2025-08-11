@@ -1,0 +1,3 @@
+Cryptocurrency is a form of digital money that uses cryptography for secure transactions.
+It operates on decentralized networks, typically based on blockchain technology.
+Popular examples include Bitcoin, Ethereum, and many other altcoins.
